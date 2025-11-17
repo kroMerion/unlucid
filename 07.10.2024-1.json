@@ -1,0 +1,25 @@
+{
+    "name": "Stanley Hancock",
+    "age": 6,
+    "address": {
+        "street": "Flores Parkways",
+        "city": "Fowlerport",
+        "state": "New Jersey",
+        "zip": "33959"
+    },
+    "contact": {
+        "phone": "471.372.9164",
+        "servicePhone": "800499167"
+    },
+    "birthday": "2019-07-01",
+    "ip": "90.29.26.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Third treatment maintain. Ok though those check so share west. Protect probably decade compare.",
+        "bio": "Sure hour say card people leg answer. Long force cup same. Instead day great always. Often road until feel magazine course."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
