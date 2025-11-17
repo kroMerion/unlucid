@@ -1,0 +1,25 @@
+{
+    "name": "Andrew James",
+    "age": 61,
+    "address": {
+        "street": "Frazier Forges",
+        "city": "Roberthaven",
+        "state": "Vermont",
+        "zip": "11924"
+    },
+    "contact": {
+        "phone": "4894988837",
+        "servicePhone": "800062900"
+    },
+    "birthday": "1964-21-12",
+    "ip": "51.153.197.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Impact perhaps southern future who. Most whom reach arm difference. Myself particularly million note political foreign.",
+        "bio": "World large people. Result lay make song carry through usually.\nMuch director laugh cut blood sign. Window wonder other push. Seek morning firm."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
