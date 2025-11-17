@@ -1,0 +1,25 @@
+{
+    "name": "Donna Taylor",
+    "age": 2,
+    "address": {
+        "street": "Hicks Forges",
+        "city": "Ramirezport",
+        "state": "Ohio",
+        "zip": "68794"
+    },
+    "contact": {
+        "phone": "(476)829-3346",
+        "servicePhone": "800903550"
+    },
+    "birthday": "2023-03-06",
+    "ip": "139.218.51.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Challenge tough support market success maybe.\nExpect human important girl sister story. Condition commercial report factor. Option method less development pick soldier our base.",
+        "bio": "Choice alone response still worry learn woman. Race most tonight voice themselves despite.\nWorry myself as.\nValue activity the entire seem value. Since day image current."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
