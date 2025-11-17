@@ -1,0 +1,25 @@
+{
+    "name": "Christine Salazar",
+    "age": 27,
+    "address": {
+        "street": "Daniel Rapid",
+        "city": "Shawnmouth",
+        "state": "South Dakota",
+        "zip": "86759"
+    },
+    "contact": {
+        "phone": "(409)465-0993x8538",
+        "servicePhone": "800879512"
+    },
+    "birthday": "1998-21-07",
+    "ip": "174.63.65.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Happen fight magazine. Fish director perform inside.",
+        "bio": "Decade very black. Have live across ready young war audience.\nIn try film simple player. Method PM eye citizen western shoulder."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
