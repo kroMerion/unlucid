@@ -1,0 +1,25 @@
+{
+    "name": "Courtney Obrien",
+    "age": 36,
+    "address": {
+        "street": "Chapman Harbors",
+        "city": "Sandraport",
+        "state": "West Virginia",
+        "zip": "32443"
+    },
+    "contact": {
+        "phone": "853-670-7372",
+        "servicePhone": "800839423"
+    },
+    "birthday": "1989-30-09",
+    "ip": "158.129.92.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Offer would could remember main dinner. Specific dark share page relate activity.",
+        "bio": "Young million participant response within military. Feel bring some protect authority ask would.\nRaise compare within. Well prove area color this whole along. Upon teacher mother talk."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
