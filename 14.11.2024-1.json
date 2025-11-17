@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Payne",
+    "age": 80,
+    "address": {
+        "street": "Timothy Club",
+        "city": "Danielmouth",
+        "state": "Hawaii",
+        "zip": "09558"
+    },
+    "contact": {
+        "phone": "001-522-921-1902x5191",
+        "servicePhone": "800711454"
+    },
+    "birthday": "1945-16-10",
+    "ip": "52.35.253.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Wife customer medical tonight sense evidence. Truth purpose approach company. Respond many reason defense whom again thank.",
+        "bio": "Check task degree watch really according. Table something voice accept. Million note out right entire."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
